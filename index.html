@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'" />
+  <title>Meridian: market terminal for your desktop</title>
+  <meta name="description" content="Meridian is a desktop market terminal with charts, screeners, macro data and AI research tools. Mac, Windows and Linux." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="icon.png" />
+</head>
+<body>
+  <header class="top">
+    <span class="logo"><img src="icon.png" alt="" width="22" height="22" /> MERIDIAN</span>
+    <nav><a href="#features">Features</a><a href="#download">Download</a><a href="#faq">FAQ</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">DESKTOP MARKET TERMINAL</p>
+      <h1>Every market tool you need.<br />One keyboard-first screen.</h1>
+      <p class="lede">Charts, screeners, macro heatmaps, filings and news, plus AI that backtests your setups and builds your indicators from a sentence. No API keys to set up.</p>
+      <div class="cta">
+        <a id="primary" class="btn" href="#download">Download</a>
+        <span id="primary-note" class="muted">Mac, Windows and Linux</span>
+      </div>
+      <pre class="screen" aria-hidden="true">SPY SBT &lt;GO&gt;
+LONG 15-MIN OPENING RANGE BREAK  TARGET 2R  STOP RANGE LOW
+TARGET FIRST  ##########          STOP FIRST  ############
+HIT RATE  ......|=====[*]=====|.......  BREAK-EVEN  |
+NET AFTER COSTS  ___/\__/\/\___/\___</pre>
+    </section>
+
+    <section id="features" class="grid">
+      <article><h3>Setup backtester</h3><p>Describe an intraday setup in plain English. See how often it hit its target before its stop, with a 95% range, break-even after costs and an equity curve.</p></article>
+      <article><h3>AI indicator builder</h3><p>"Volume spike above VWAP." AI writes a checked formula, the app plots it on your chart and counts every time it fired.</p></article>
+      <article><h3>Terminal speed</h3><p>Type a command, get a panel. Dozens of panels for charts, screeners, macro, rates, filings, news and more, in a dense layout you arrange.</p></article>
+      <article><h3>Nothing to configure</h3><p>Data and AI run on our servers. You sign in; there are no API keys to buy or paste.</p></article>
+      <article><h3>View only</h3><p>Meridian never connects to a brokerage and never places orders.</p></article>
+      <article><h3>Updates itself</h3><p>New versions install with one click from inside the app, checked against a signature before they run.</p></article>
+    </section>
+
+    <section id="download" class="download">
+      <h2>Download <span id="version" class="muted"></span></h2>
+      <p class="muted">Access is invite only during early access. Install the app, then sign in with your invited email.</p>
+      <div class="dl">
+        <a class="btn alt" data-os="mac-arm64" href="#">Mac (Apple silicon)</a>
+        <a class="btn alt" data-os="mac-x64" href="#">Mac (Intel)</a>
+        <a class="btn alt" data-os="win" href="#">Windows</a>
+        <a class="btn alt" data-os="linux-appimage" href="#">Linux (AppImage)</a>
+        <a class="btn alt" data-os="linux-deb" href="#">Linux (.deb)</a>
+      </div>
+      <p id="dl-status" class="muted">Loading the latest version...</p>
+      <details>
+        <summary>First install on a Mac</summary>
+        <p>Early builds are not yet notarized by Apple. Open the app once, then go to System Settings &gt; Privacy &amp; Security and click Open Anyway. Updates after that install from inside the app.</p>
+      </details>
+      <details>
+        <summary>First install on Windows</summary>
+        <p>Windows may show "Windows protected your PC". Click More info, then Run anyway.</p>
+      </details>
+    </section>
+
+    <section id="faq" class="faq">
+      <h2>FAQ</h2>
+      <h3>Is the data real time?</h3>
+      <p>Each panel shows its source and how old its data is. Delayed data is always labeled as delayed.</p>
+      <h3>Is this investment advice?</h3>
+      <p>No. Meridian is a research tool. AI answers and backtests are model estimates based on past data, which does not predict future results.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Research tool. Not financial advice. Data may be delayed, incomplete or wrong.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
