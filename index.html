@@ -12,7 +12,7 @@
 <body>
   <header class="top">
     <span class="logo"><img src="icon.png" alt="" width="22" height="22" /> MERIDIAN</span>
-    <nav><a href="#features">Features</a><a href="#download">Download</a><a href="#faq">FAQ</a></nav>
+    <nav><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#download">Download</a><a href="#faq">FAQ</a></nav>
   </header>
 
   <main>
@@ -40,9 +40,19 @@ NET AFTER COSTS  ___/\__/\/\___/\___</pre>
       <article><h3>Updates itself</h3><p>New versions install with one click from inside the app, checked against a signature before they run.</p></article>
     </section>
 
+    <section id="pricing" class="pricing">
+      <h2>Pricing</h2>
+      <div class="plans">
+        <article><h3>Free</h3><p class="price">$0</p><ul><li>Charts, screens, news and filings</li><li>A taste of the AI tools</li><li>1 year of backtest history</li><li>3 alerts</li></ul></article>
+        <article class="pick"><h3>Pro</h3><p class="price">$29<span>/month</span></p><ul><li>Everything in Free</li><li>Daily AI research and indicator building</li><li>3 years of intraday backtests</li><li>25 alerts</li></ul></article>
+        <article><h3>Premium</h3><p class="price">$99<span>/month</span></p><ul><li>Everything in Pro</li><li>Heavy AI use</li><li>Intraday backtests back to 2020</li><li>100 alerts</li></ul></article>
+      </div>
+      <p class="muted">Upgrade inside the app (PLAN). Payments by Stripe. Cancel any time; you keep your plan until the end of the paid month. Prices in US dollars; tax may apply.</p>
+    </section>
+
     <section id="download" class="download">
       <h2>Download <span id="version" class="muted"></span></h2>
-      <p class="muted">Access is invite only during early access. Install the app, then sign in with your invited email.</p>
+      <p class="muted">Install the app, then sign in with your email (we send you a code). Prefer the browser or your phone? <a href="https://meridian-web.masonngo70.workers.dev">Open Meridian on the web</a>.</p>
       <div class="dl">
         <a class="btn alt" data-os="mac-arm64" href="#">Mac (Apple silicon)</a>
         <a class="btn alt" data-os="mac-x64" href="#">Mac (Intel)</a>
@@ -64,7 +74,11 @@ NET AFTER COSTS  ___/\__/\/\___/\___</pre>
     <section id="faq" class="faq">
       <h2>FAQ</h2>
       <h3>Is the data real time?</h3>
-      <p>Each panel shows its source and how old its data is. Delayed data is always labeled as delayed.</p>
+      <p>Prices are live from Narwhal for US stocks and ETFs. Each panel shows its source and how old its data is, and anything older than it should be is labeled stale. News comes from the GDELT Project and SEC EDGAR filings.</p>
+      <h3>Do I need API keys or data subscriptions?</h3>
+      <p>No. Your plan includes the data and the AI. You just sign in.</p>
+      <h3>Can it trade for me?</h3>
+      <p>No. Meridian never connects to a brokerage and never places orders.</p>
       <h3>Is this investment advice?</h3>
       <p>No. Meridian is a research tool. AI answers and backtests are model estimates based on past data, which does not predict future results.</p>
     </section>
@@ -72,6 +86,7 @@ NET AFTER COSTS  ___/\__/\/\___/\___</pre>
 
   <footer>
     <p>Research tool. Not financial advice. Data may be delayed, incomplete or wrong.</p>
+    <p><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="credits.html">Data credits</a> · <a href="mailto:SUPPORT_EMAIL">Support</a></p>
   </footer>
   <script src="app.js"></script>
 </body>
